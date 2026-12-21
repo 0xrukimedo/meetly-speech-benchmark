@@ -1,0 +1,74 @@
+{
+ "speed": {
+  "what": "GPU time per second of speech on one NVIDIA L4 GPU, one clip at a time (no batching), as we measured it on 16-17 Dec 2026. The timing script needs the model weights, which are not released.",
+  "meetly-v12": {
+   "listening_ms": 6.0,
+   "writing_ms": 16.1
+  },
+  "open-f": {
+   "listening_ms": 6.0,
+   "writing_ms": 87.8
+  }
+ },
+ "machine": {
+  "what": "Our assumed price of one cloud GPU server with an NVIDIA L4, on demand, in US dollars an hour. We do not name our hosting provider.",
+  "per_hour": 0.75
+ },
+ "busy_share": [
+  1.0,
+  0.25
+ ],
+ "commercial_list_prices_per_audio_hour": {
+  "read_on": "2026-12-21",
+  "rows": [
+   {
+    "service": "AssemblyAI Universal-2, pre-recorded",
+    "usd_per_hour": 0.15,
+    "printed": "$0.15/hr",
+    "url": "https://www.assemblyai.com/pricing"
+   },
+   {
+    "service": "AssemblyAI STT-3.7, pre-recorded",
+    "usd_per_hour": 0.21,
+    "printed": "$0.21/hr",
+    "url": "https://www.assemblyai.com/pricing"
+   },
+   {
+    "service": "AssemblyAI STT-3.7 Realtime, streaming",
+    "usd_per_hour": 0.3,
+    "printed": "$0.30/hr",
+    "url": "https://www.assemblyai.com/pricing"
+   },
+   {
+    "service": "Deepgram Nova-3 Multilingual, pre-recorded, pay as you go",
+    "usd_per_hour": 0.312,
+    "printed": "$0.0052 / min",
+    "url": "https://deepgram.com/pricing"
+   },
+   {
+    "service": "Deepgram Nova-3 Multilingual, streaming, pay as you go (promotion)",
+    "usd_per_hour": 0.35,
+    "printed": "$0.35 (FAQ)",
+    "url": "https://deepgram.com/pricing"
+   },
+   {
+    "service": "Amazon Transcribe, batch (AWS's own US East example)",
+    "usd_per_hour": 0.36,
+    "printed": "$0.006 per minute",
+    "url": "https://aws.amazon.com/transcribe/pricing/"
+   },
+   {
+    "service": "Amazon Transcribe, streaming (AWS's own US East example)",
+    "usd_per_hour": 0.6,
+    "printed": "$0.01 per minute",
+    "url": "https://aws.amazon.com/transcribe/pricing/"
+   }
+  ],
+  "note": "List prices for complete speech services, read from each vendor's own pricing page. They include far more than compute, so they are not like-for-like with our compute-only estimate."
+ },
+ "cloud_models_in_this_test": {
+  "what": "List price per minute of the two commercial cloud AI models in the mixed Hindi-English test, when they were run (December 2026)",
+  "cloud-a": 0.005,
+  "cloud-b": 0.0032
+ }
+}

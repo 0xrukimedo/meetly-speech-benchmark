@@ -1,0 +1,20 @@
+{
+ "gpu_server_per_hour": 0.75,
+ "meetly-v12": {
+  "gpu_s_per_s": 0.0221,
+  "x_real_time": 45.2,
+  "usd_per_audio_hour": [
+   0.0166,
+   0.0663
+  ]
+ },
+ "open-f": {
+  "gpu_s_per_s": 0.0938,
+  "x_real_time": 10.7,
+  "usd_per_audio_hour": [
+   0.0703,
+   0.2814
+  ]
+ },
+ "v12_speedup_over_open_f": 4.24
+}

@@ -1,0 +1,542 @@
+{
+ "fleurs_hi": {
+  "title": "Hindi, read speech (FLEURS)",
+  "clips": 418,
+  "distinct_sentences": 265,
+  "minutes": 80.5,
+  "systems": {
+   "meetly-v12": {
+    "name": "Meetly v12",
+    "wer": 11.4856,
+    "cer": 4.6737,
+    "wer_range": [
+     10.3638,
+     12.7096
+    ]
+   },
+   "meetly-v12-mixed": {
+    "name": "Meetly v12, English in English letters",
+    "wer": 17.8094,
+    "cer": 15.6594,
+    "wer_range": [
+     16.5189,
+     19.1582
+    ],
+    "minus_meetly-v12_wer": [
+     5.2506,
+     7.4135,
+     "Meetly v12 fewer errors"
+    ]
+   },
+   "open-f": {
+    "name": "Open model F",
+    "wer": 10.8851,
+    "cer": 4.3838,
+    "wer_range": [
+     9.7802,
+     12.0857
+    ],
+    "minus_meetly-v12_wer": [
+     -1.0398,
+     -0.1779,
+     "Open model F fewer errors"
+    ]
+   },
+   "open-c": {
+    "name": "Open model C",
+    "wer": 10.4106,
+    "cer": 4.2554,
+    "wer_range": [
+     9.309,
+     11.5974
+    ],
+    "minus_meetly-v12_wer": [
+     -1.5628,
+     -0.6081,
+     "Open model C fewer errors"
+    ]
+   }
+  }
+ },
+ "kathbath_hi": {
+  "title": "Hindi, read speech (Kathbath)",
+  "clips": 300,
+  "distinct_sentences": 300,
+  "minutes": 27.9,
+  "systems": {
+   "meetly-v12": {
+    "name": "Meetly v12",
+    "wer": 12.4287,
+    "cer": 3.6059,
+    "wer_range": [
+     10.8597,
+     14.0341
+    ]
+   },
+   "meetly-v12-mixed": {
+    "name": "Meetly v12, English in English letters",
+    "wer": 21.1802,
+    "cer": 18.1808,
+    "wer_range": [
+     19.2761,
+     23.0681
+    ],
+    "minus_meetly-v12_wer": [
+     7.2141,
+     10.2761,
+     "Meetly v12 fewer errors"
+    ]
+   },
+   "open-f": {
+    "name": "Open model F",
+    "wer": 11.7161,
+    "cer": 3.3675,
+    "wer_range": [
+     10.1558,
+     13.3087
+    ],
+    "minus_meetly-v12_wer": [
+     -1.3341,
+     -0.1141,
+     "Open model F fewer errors"
+    ]
+   },
+   "open-c": {
+    "name": "Open model C",
+    "wer": 11.0889,
+    "cer": 3.1581,
+    "wer_range": [
+     9.5647,
+     12.6271
+    ],
+    "minus_meetly-v12_wer": [
+     -1.949,
+     -0.7662,
+     "Open model C fewer errors"
+    ]
+   }
+  }
+ },
+ "gramvaani_hi": {
+  "title": "Hindi, phone-in radio (Gramvaani)",
+  "clips": 300,
+  "distinct_sentences": 299,
+  "minutes": 49.4,
+  "systems": {
+   "meetly-v12": {
+    "name": "Meetly v12",
+    "wer": 21.7501,
+    "cer": 9.8277,
+    "wer_range": [
+     20.4063,
+     23.1436
+    ]
+   },
+   "meetly-v12-mixed": {
+    "name": "Meetly v12, English in English letters",
+    "wer": 31.0951,
+    "cer": 22.1505,
+    "wer_range": [
+     29.2538,
+     32.9528
+    ],
+    "minus_meetly-v12_wer": [
+     8.0702,
+     10.7107,
+     "Meetly v12 fewer errors"
+    ]
+   },
+   "open-f": {
+    "name": "Open model F",
+    "wer": 19.4866,
+    "cer": 8.9545,
+    "wer_range": [
+     18.2168,
+     20.8077
+    ],
+    "minus_meetly-v12_wer": [
+     -2.9419,
+     -1.5744,
+     "Open model F fewer errors"
+    ]
+   },
+   "open-c": {
+    "name": "Open model C",
+    "wer": 19.436,
+    "cer": 8.6825,
+    "wer_range": [
+     18.1889,
+     20.7155
+    ],
+    "minus_meetly-v12_wer": [
+     -3.082,
+     -1.5489,
+     "Open model C fewer errors"
+    ]
+   }
+  }
+ },
+ "fleurs_bn": {
+  "title": "Bengali, read speech (FLEURS)",
+  "clips": 300,
+  "distinct_sentences": 219,
+  "minutes": 66.6,
+  "systems": {
+   "meetly-v12": {
+    "name": "Meetly v12",
+    "wer": 16.1519,
+    "cer": 5.1915,
+    "wer_range": [
+     14.5609,
+     17.864
+    ]
+   },
+   "meetly-v12-mixed": {
+    "name": "Meetly v12, English in English letters",
+    "wer": 27.3518,
+    "cer": 17.3152,
+    "wer_range": [
+     25.0143,
+     29.7486
+    ],
+    "minus_meetly-v12_wer": [
+     9.2098,
+     13.1823,
+     "Meetly v12 fewer errors"
+    ]
+   },
+   "open-f": {
+    "name": "Open model F",
+    "wer": 15.0337,
+    "cer": 4.921,
+    "wer_range": [
+     13.364,
+     16.8133
+    ],
+    "minus_meetly-v12_wer": [
+     -1.812,
+     -0.4197,
+     "Open model F fewer errors"
+    ]
+   },
+   "open-c": {
+    "name": "Open model C",
+    "wer": 13.667,
+    "cer": 4.6095,
+    "wer_range": [
+     12.0754,
+     15.3973
+    ],
+    "minus_meetly-v12_wer": [
+     -3.2151,
+     -1.783,
+     "Open model C fewer errors"
+    ]
+   }
+  }
+ },
+ "fleurs_en": {
+  "title": "English, read speech (FLEURS, 40 clips)",
+  "clips": 40,
+  "distinct_sentences": 40,
+  "minutes": 6.3,
+  "systems": {
+   "meetly-v12": {
+    "name": "Meetly v12",
+    "wer": 16.8132,
+    "cer": 9.9752,
+    "wer_range": [
+     13.24,
+     20.6813
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     3.7987,
+     10.7407,
+     "Meetly v12, English in English letters fewer errors"
+    ]
+   },
+   "meetly-v12-mixed": {
+    "name": "Meetly v12, English in English letters",
+    "wer": 9.7802,
+    "cer": 4.7492,
+    "wer_range": [
+     6.9694,
+     12.7992
+    ]
+   },
+   "open-f": {
+    "name": "Open model F",
+    "wer": 8.1319,
+    "cer": 4.6729,
+    "wer_range": [
+     5.5056,
+     10.7676
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     -4.3243,
+     0.9605,
+     "no clear difference"
+    ]
+   },
+   "open-f-mixed": {
+    "name": "Open model F, English in English letters",
+    "wer": 7.3626,
+    "cer": 4.2724,
+    "wer_range": [
+     4.9494,
+     9.8105
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     -4.8619,
+     0.0,
+     "no clear difference"
+    ]
+   },
+   "open-c": {
+    "name": "Open model C",
+    "wer": 9.1209,
+    "cer": 6.1034,
+    "wer_range": [
+     6.1179,
+     12.4854
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     -3.444,
+     2.4775,
+     "no clear difference"
+    ]
+   }
+  }
+ },
+ "hinglish": {
+  "title": "Hindi-English mixed (MUCS 2021)",
+  "clips": 300,
+  "distinct_sentences": 293,
+  "minutes": 34.2,
+  "systems": {
+   "meetly-v12": {
+    "name": "Meetly v12",
+    "wer": 63.5066,
+    "cer": 58.4494,
+    "wer_range": [
+     58.4809,
+     68.8059
+    ],
+    "either": 48.0205,
+    "edges": 28.5214,
+    "edges_range": [
+     25.5972,
+     31.5601
+    ],
+    "english_in_english_letters": [
+     0,
+     946
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     13.2615,
+     19.7036,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_either": [
+     6.0589,
+     9.4802,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_edges": [
+     3.7608,
+     6.3877,
+     "Meetly v12, English in English letters fewer errors"
+    ]
+   },
+   "meetly-v12-mixed": {
+    "name": "Meetly v12, English in English letters",
+    "wer": 47.0778,
+    "cer": 39.0276,
+    "wer_range": [
+     42.2438,
+     52.14
+    ],
+    "either": 40.3178,
+    "edges": 23.4581,
+    "edges_range": [
+     20.3889,
+     26.6468
+    ],
+    "english_in_english_letters": [
+     682,
+     946
+    ]
+   },
+   "open-f": {
+    "name": "Open model F",
+    "wer": 65.3649,
+    "cer": 60.3417,
+    "wer_range": [
+     60.0989,
+     71.1749
+    ],
+    "either": 49.9327,
+    "edges": 28.4675,
+    "edges_range": [
+     25.5313,
+     31.5029
+    ],
+    "english_in_english_letters": [
+     0,
+     946
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     14.6728,
+     22.1924,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_either": [
+     7.361,
+     12.3347,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_edges": [
+     3.6769,
+     6.373,
+     "Meetly v12, English in English letters fewer errors"
+    ]
+   },
+   "open-f-mixed": {
+    "name": "Open model F, English in English letters",
+    "wer": 46.216,
+    "cer": 38.4809,
+    "wer_range": [
+     41.4004,
+     51.1535
+    ],
+    "either": 39.5637,
+    "edges": 23.0541,
+    "edges_range": [
+     19.9379,
+     26.2386
+    ],
+    "english_in_english_letters": [
+     693,
+     946
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     -1.6356,
+     -0.1122,
+     "Open model F, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_either": [
+     -1.5034,
+     -0.0262,
+     "Open model F, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_edges": [
+     -0.93,
+     0.1083,
+     "no clear difference"
+    ]
+   },
+   "open-c": {
+    "name": "Open model C",
+    "wer": 64.6108,
+    "cer": 59.7582,
+    "wer_range": [
+     59.5106,
+     70.0621
+    ],
+    "either": 49.2055,
+    "edges": 28.3329,
+    "edges_range": [
+     25.4188,
+     31.3862
+    ],
+    "english_in_english_letters": [
+     0,
+     946
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     14.1565,
+     21.0196,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_either": [
+     7.0345,
+     10.8382,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_edges": [
+     3.5461,
+     6.257,
+     "Meetly v12, English in English letters fewer errors"
+    ]
+   },
+   "cloud-a": {
+    "name": "Commercial cloud AI model A",
+    "wer": 53.9995,
+    "cer": 48.3154,
+    "wer_range": [
+     49.8869,
+     58.2677
+    ],
+    "either": 41.5567,
+    "edges": 26.7439,
+    "edges_range": [
+     23.7847,
+     29.7816
+    ],
+    "english_in_english_letters": [
+     206,
+     946
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     3.9331,
+     9.7874,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_either": [
+     -0.7737,
+     2.9108,
+     "no clear difference"
+    ],
+    "minus_meetly-v12-mixed_edges": [
+     2.1485,
+     4.4421,
+     "Meetly v12, English in English letters fewer errors"
+    ]
+   },
+   "cloud-b": {
+    "name": "Commercial cloud AI model B",
+    "wer": 55.1576,
+    "cer": 50.4862,
+    "wer_range": [
+     51.1215,
+     59.434
+    ],
+    "either": 42.1492,
+    "edges": 27.6326,
+    "edges_range": [
+     24.6325,
+     30.7819
+    ],
+    "english_in_english_letters": [
+     133,
+     946
+    ],
+    "minus_meetly-v12-mixed_wer": [
+     4.9112,
+     11.182,
+     "Meetly v12, English in English letters fewer errors"
+    ],
+    "minus_meetly-v12-mixed_either": [
+     -0.296,
+     3.7027,
+     "no clear difference"
+    ],
+    "minus_meetly-v12-mixed_edges": [
+     2.8675,
+     5.5315,
+     "Meetly v12, English in English letters fewer errors"
+    ]
+   }
+  }
+ }
+}
