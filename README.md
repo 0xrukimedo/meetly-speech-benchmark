@@ -47,7 +47,7 @@ On every Hindi and Bengali set, both open models made fewer errors than v12, and
 
 † **Which output mode is scored.** v12 and open model F can write English words in English letters. Hindi and Bengali references are written almost entirely in Indian letters, so those sets score the Indian-letter mode. English and mixed Hindi-English references write English in English letters, so those sets score the English-letter mode. For Hindi, Bengali and mixed Hindi-English, our test plan fixed this before any results; English follows the same rule. [results/scores.md](results/scores.md) has every system and mode that was run.
 
-### 3. Infrastructure: 4.2 times as fast as the open model it came from
+### 3. Infrastructure: 4.2 times as fast as open model F
 
 | | GPU time per second of speech | Faster than real time | Estimated compute cost per audio hour |
 |---|---|---|---|
@@ -100,6 +100,7 @@ Every system, set and measure: [results/scores.md](results/scores.md) and [resul
 
 ## Limits
 
+- Meetly v12 and both open models were told the main language of each clip: Hindi for the mixed Hindi-English set. The commercial cloud AI models were not. Their instructions said that the speaker may mix Bengali, Hindi and English, and asked for English words in English letters. This may have helped v12 and the open models. These scores do not measure how well a system recognises the language by itself.
 - The two exploratory counts were defined after we had seen the cloud models' results.
 - These public test sets are old. Any of these models may have heard them in training. We know of no independent check of that.
 - v12 learned partly from the MUCS 2021 training part, which we report is separate from the test part used here. This repository holds no training list to check that against.
